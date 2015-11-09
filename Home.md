@@ -7,3 +7,6 @@ Welcome to the mg_villages wiki!
 
 [[Privs used|Privs]]
 
+[[Supported mods|SupportedMods]]
+
+[[Village types|VillageTypes]]
