@@ -1,10 +1,9 @@
 Welcome to the mg_villages wiki!
 
 
-The protection system
+[[The protection system|Protection]]
 
-Chat commands
+[[Chat commands|ChatCommands]]
 
-### Privs used
+[[Privs used|Privs]]
 
-The `mg_villages` priv has an effect on the chat commands as described above.
