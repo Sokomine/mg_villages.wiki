@@ -138,5 +138,4 @@ for an example as to why and when you might wish to set this.
 `road_materials = {'default:cobble','default:gravel','default:stonebrick','default:coalblock'}` if you want more variety.
 Note: Snow may cover your roads (it will never cover the default road gravel)
 
-
-
+The buildings themshelves are added in a diffrent way. For information about that, please take a look at [[Buildings|Buildings]].

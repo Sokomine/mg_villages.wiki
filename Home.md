@@ -11,4 +11,6 @@ Welcome to the mg_villages wiki!
 
 [[Village types|VillageTypes]]
 
+[[Buildings|Buildings]]
+
 [[Replacements|Replacements]]
