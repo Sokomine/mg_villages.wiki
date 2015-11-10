@@ -10,3 +10,5 @@ Welcome to the mg_villages wiki!
 [[Supported mods|SupportedMods]]
 
 [[Village types|VillageTypes]]
+
+[[Replacements|Replacements]]
