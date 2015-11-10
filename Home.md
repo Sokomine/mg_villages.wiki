@@ -1,5 +1,6 @@
 Welcome to the mg_villages wiki!
 
+[[Features|Features]]
 
 [[The protection system|Protection]]
 
