@@ -10,47 +10,47 @@ Diffrent [[village types|VillageTypes]] are spawned:
 
 The terrain around the village will be adjusted:
 * Griefings by mapgen's cave generator and mudflow are repaired automaticly.
-![Tree in winter](images/mg_villages_tree.jpg)
 * Trees in and around the villages may be covered with snow. If [moresnow](https://forum.minetest.net/viewtopic.php?f=9&t=9811) is installed, normal (apple) and
 jungletrees get special leaves that look like autumn or winter. They yield normal saplings and cannot be grown manually yet. 
-![Snow on roofs](images/mg_villages_snow_on_roofs.jpg)
+![Tree in winter](images/mg_villages_tree.jpg)
 * If there used to be snow on the node before the flattening, it will be there afterwards as well. At least in combination with
 [moresnow](https://forum.minetest.net/viewtopic.php?f=9&t=9811).
-![Wheat fields](images/mg_villages_wheat.jpg)
+![Snow on roofs](images/mg_villages_snow_on_roofs.jpg)
 * Villages of [[type|VillageTypes]] **medieval** are sourrounded by wheat fields and have additional dirt roads seperating the fields.
-![Wheat fields](images/mg_villages_cotton.jpg)
+![Wheat fields](images/mg_villages_wheat.jpg)
 * Villages of [[type|VillageTypes]] **taoki** are sourrounded by cotton fields. Other village types may choose other plants to grow.
-![Soil](images/mg_villages_soil.jpg)
+![Cotton fields](images/mg_villages_cotton.jpg)
 * Farmland (soil) in and around villages does not use the normal nodes that come with farming. No costy ABMs run on it. That also means you have to replace the spawned
 soil with real one if you want to harvest the plants and grow seeds on the land. There may not always be enough water nearby in order to create wet soil. Most houses where
 built before the farming mod went from a range of 5 down to 3 for water.
-![Flattened terrain](images/mg_villages_terrain.jpg)
+![Soil](images/mg_villages_soil.jpg)
 * In order to get a well-looking village that looks as if it might actually have been founded where it is, the terrain around the village is adjusted in height so that the
 central village area is flat, and the village fits into the sourrounding scenery. The same - although on a smaller scale - applies to lone houses spawned.
 Special thanks goes to paramat for this code!
-![Biomes](images/mg_villages_biomes.jpg)
+![Flattened terrain](images/mg_villages_terrain.jpg)
 * A lot of effort is placed into finding the ground node and preserving the biome type while still providing fast code.
+![Biomes](images/mg_villages_biomes.jpg)
 * Trees on the sourrounding terrain that is to be flattened are replanted.
-![Coal](images/mg_villages_coal.jpg)
 * If a cliff is created, it will randomly get some stone with coal in order to look less uniform.
-![Highlandpools](images/mg_villages_highlandpools.jpg)
+![Coal](images/mg_villages_coal.jpg)
 * Paramats [highlandpools](http://forum.minetest.net/viewtopic.php?t=8400) are integrated to a degree. They work fine and fast in most cases, but I've also observed
 peaks of four seconds for the generation of a single mapchunk. If you want it fast, better set `mg_villages.CREATE_HIGHLANDPOOLS = false` in `mg_villages/config.lua` for now.
+![Highlandpools](images/mg_villages_highlandpools.jpg)
 
 Inside the villages:
 * Each village has its own set of [[replacements|Replacements]].
-![1](images/mg_villages_replacements1.jpg) ![2](images/mg_villages_replacements2.jpg) ![3](images/mg_villages_replacements3.jpg)
 * Most villages will focus on a main wood type and then use it whenever they need a tree trunk, wooden planks, wooden stairs and whatever else is particular to that type
 of wood ([RealTest](https://forum.minetest.net/viewtopic.php?t=7573) has a lot to offer in that regard).
 Trees of that type will grow in and around the village (that's where the villagers got their wood from).
-![Torches](images/mg_villages_torch.jpg)
+![1](images/mg_villages_replacements1.jpg) ![2](images/mg_villages_replacements2.jpg) ![3](images/mg_villages_replacements3.jpg)
 * Special torches are used that look like and drop normal torches but do not melt snow.
-![Save lava](images/mg_villages_lava2.jpg)
+![Torches](images/mg_villages_torch.jpg)
 * In order to avoid lava accidents, all buildings use a safe version of lava sources and flowing lava.
-![Gravel road](images/mg_villages_road.jpg)
+![Save lava](images/mg_villages_lava2.jpg)
 * The gravel road nodes are a bit lower than normal nodes which makes roads look nicer. I saw the effect in the
 [pixture game](https://forum.minetest.net/viewtopic.php?f=15&t=1318), liked it and copied the idea.
 images/mg_villages_chest.jpg
-![Random content of a chest](images/mg_villages_chest.jpg)
+![Gravel road](images/mg_villages_road.jpg)
 * Chests, shelves etc. are randomly filled with loot for players wandering through. The emphasis for the content of these chests lies on what is halfway realistic. People just
 won't save bricks for a house in their chest, but, lacking clothes, tools, perhaps some valuable ores, and in particular food may be found.
+![Random content of a chest](images/mg_villages_chest.jpg)
