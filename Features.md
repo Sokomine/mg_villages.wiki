@@ -17,7 +17,7 @@ jungletrees get special leaves that look like autumn or winter. They yield norma
 [moresnow](https://forum.minetest.net/viewtopic.php?f=9&t=9811).
 ![Snow on roofs](images/mg_villages_snow_on_roofs.jpg)
 * Villages of [[type|VillageTypes]] **medieval** are sourrounded by wheat fields and have additional dirt roads seperating the fields.
-![Wheat fields](images/mg_villages_wheat.jpg)
+![Wheat fields](images/mg_villages_field.jpg)
 * Villages of [[type|VillageTypes]] **taoki** are sourrounded by cotton fields. Other village types may choose other plants to grow.
 ![Cotton fields](images/mg_villages_cotton.jpg)
 * Farmland (soil) in and around villages does not use the normal nodes that come with farming. No costy ABMs run on it. That also means you have to replace the spawned
