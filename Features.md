@@ -9,6 +9,7 @@ Diffrent [[village types|VillageTypes]] are spawned:
 
 
 The terrain around the village will be adjusted:
+* Works with (almost) any mapgen, even `singlenode`, as long as `chunksize = 5` is set in your minetest.conf (the default value).
 * Griefings by mapgen's cave generator and mudflow are repaired automaticly.
 * Trees in and around the villages may be covered with snow. If [moresnow](https://forum.minetest.net/viewtopic.php?f=9&t=9811) is installed, normal (apple) and
 jungletrees get special leaves that look like autumn or winter. They yield normal saplings and cannot be grown manually yet. 

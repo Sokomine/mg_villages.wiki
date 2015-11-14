@@ -55,3 +55,17 @@ Values used internally:
 * `on_constr` (internal) list of nodenames for which on_construct has to be called
 * `after_place_node`(interal) list of nodenames for which after_place_node has to be called
 * `scm_data_cache` (internal) representation of the schematic in a 3d lua table
+
+###Example
+
+Example of adding a simple house:
+`mg_villages.add_building( { scm="sandcity_tiny_3_1_270", mts_path=path, weight={sandcity=1, single=1}, inh=nil,  typ='house'})`
+The line above will add the building found in the file `schems/sandcity_tiny_3_1_270`, which was saved using [handle_schematics](https://forum.minetest.net/viewtopic.php?f=9&t=13116).
+It will be used for the [[village type|VillageTypes]] sandcity and single (which stands for lone houses).
+
+
+A more complex example:
+`{scm="forge_1", yoff= 0, orients={0}, farming_plus=0, avoid='', typ='forge', weight={medieval=2, single=1/2}, pervillage=1, inh=-1}`
+The schematic is saved in the file `forge_1`, it is not burried in the ground (yoff=0), orientated correctly, does not grow any intresting farming products,
+is of (internal) type forge, has a priority of 2 (normal houses: 1) in medieval villages, while having a priority of 1/2 (=less frequent) if used as a lone house,
+can occour once per village (pervillage=1), and has one mob (inh=-1) working, but not living, there.
