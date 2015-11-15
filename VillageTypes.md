@@ -22,12 +22,12 @@ cotton; others usually just let the grass grow.
 
 These are directly included in **mg_villages** and always available.
 
-![Nore village](images/vt_nore.jpg)
+![Nore village](images/vt_nore.jpg)   
 **nore** Nores [experimental mg mapgen](https://forum.minetest.net/viewtopic.php?t=7263)
 is also where the original code for the village generation came from.
 And also these houses here.
 
-![Taoki village](images/vt_taoki.jpg)
+![Taoki village](images/vt_taoki.jpg)   
 **taoki** from MirceaKitsune's [Structure IO mod](url=https://forum.minetest.net/viewtopic.php?t=5524)
 
 ###6.3 Village types depending on the cottages mod
@@ -37,25 +37,25 @@ The houses for these village types below have been built by me, Sokomine. They r
 in order to work.
 These village types are also directly included in **mg_villages** but will only be used if the cottages mod is installed.
 
-![Medieval village](images/vt_medieval.jpg)
+![Medieval village](images/vt_medieval.jpg)   
 **medieval** tries to rebuild (German) medieval villages
 
-![Characoal camps](images/vt_charachoal.jpg)
+![Characoal camps](images/vt_charachoal.jpg)   
 **charachoal** consists of the charachoal burner's hut and the fireplace where he burns the wood to coal
 
-![Lumberjack village](images/vt_lumberjack.jpg)
+![Lumberjack village](images/vt_lumberjack.jpg)   
 **lumberjack** has wooden homes for lumberjacks with piles of wood in front of some huts; may also contain a shop and a school
 
-![Claytrader village](images/vt_claytrader.jpg)
+![Claytrader village](images/vt_claytrader.jpg)   
 **claytrader** offers clay, brick and glass to those in need, thus preserving many beaches
 
-![Logcabin village](images/vt_logcabin.jpg)
+![Logcabin village](images/vt_logcabin.jpg)   
 **logcabin** very simple, poor huts; the bare minimum
 
-![Tent village](images/vt_tent.jpg)
+![Tent village](images/vt_tent.jpg)   
 **tent** is for new settlements in the wild
 
-![Grasshut village](images/vt_grasshut.jpg)
+![Grasshut village](images/vt_grasshut.jpg)   
 **grasshut** requires the dryplants mod to be installed, which can be found in the
 [grasses modpack](https://forum.minetest.net/viewtopic.php?t=7143), or in the
 [DreamBuilder Game](https://forum.minetest.net/viewtopic.php?t=9196).
@@ -74,7 +74,7 @@ It's a pity that the mod can no longer be found.
 
 ![A lone small farm](images/vt_farm_tiny.jpg)
 ![Fort](images/vt_fort.jpg)
-![Chateau](images/vt_chateau.jpg)
+![Chateau](images/vt_chateau.jpg)   
 Lone houses outside villages may also spawn. The purpose of some of them may be obvious from their name:
 **tower**,
 **chateau**,
@@ -92,26 +92,26 @@ The type **single** is a catch-all for types not covered above.
 These mods exist mostly in order to show you how easy it is to create a new village type.
 They also create nice villages using mostly default nodes.
 
-![Gambit village](images/vt_gambit.jpg)
+![Gambit village](images/vt_gambit.jpg)   
 **gambit**: [village_gambit](https://github.com/Sokomine/village_gambit)
 adds a new village type named **gambit**.
 It was built by the forum user of that name for the peaceful mobs by jojo1997.
 See also [this thread](https://forum.minetest.net/viewtopic.php?f=11&t=4167&p=176842#p176842).
 
-![Cornernote village](images/vt_cornernote.jpg)
+![Cornernote village](images/vt_cornernote.jpg)   
 **cornernote**: [village_towntest](https://github.com/Sokomine/village_towntest)
 uses the buildings from Cornernotes [towntest mod](https://forum.minetest.net/viewtopic.php?t=3223)
 and adds the new village type **cornernote**.
 
-![Modern houses village](images/vt_modern_houses.jpg)
+![Modern houses village](images/vt_modern_houses.jpg)   
 **modern houses** have been built by BorisGrishenko. See
 [this forum thread](https://forum.minetest.net/viewtopic.php?f=12&t=10705).
 
-![Ruins village](images/vt_ruins.jpg)
+![Ruins village](images/vt_ruins.jpg)   
 **ruins** have been built by AgentNagel42.  See
 [this forum thread](https://forum.minetest.net/viewtopic.php?f=5&t=13297).
 
-![Sandcity](images/vt_sandcity.jpg)
+![Sandcity](images/vt_sandcity.jpg)   
 **sandcity** has been built by me, Sokomine, and can be found in
 [village_sandcity](https://github.com/Sokomine/village_sandcity).
 That city is intended to be a home for those poor sandmobs that we all so often kill in passing.
