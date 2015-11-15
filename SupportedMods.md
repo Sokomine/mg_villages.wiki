@@ -27,6 +27,7 @@ In general, if you have Minetest Game, RealTest or another subgame, you ought to
 
 ###2.2 Go farming
 
+![Farming](images/mg_villages_farmingplusplus.jpg)
 In combination with
 [farming_plus](https://forum.minetest.net/viewtopic.php?f=11&t=2787),
 [farming_plusplus](http://forum.minetest.net/viewtopic.php?f=9&t=10187) or
@@ -59,6 +60,7 @@ Roofs, fences and other nodes will get a snow coat.
 Stairs and slabs also cannot be covered by normal snow slabs.
 If you like winter, install moresnow.
 
+![Trader](images/mg_villages_trader.jpg)
 Most people want mobs that populate the world.
 And it feels pretty empty without anyone "living" inside the villages.
 [mobf_trader](https://forum.minetest.net/viewtopic.php?t=9013)
@@ -78,6 +80,7 @@ installed, the NPC from mobs_redo will gain the ability to trade when you right-
 Worlds feel empty without mobs running around.
 Use a mobs mod to let animals roam around!
 
+![Bell](images/mg_villages_bell.jpg)
 The [bell](https://github.com/Sokomine/bell)
 mod adds a bell that chimes the hour.
 A must-have for medieval villages.
