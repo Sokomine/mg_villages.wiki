@@ -4,7 +4,7 @@ This mod adds villages to [Minetest](http://www.minetest.net).
 The mod is based on (and derived from)
 Nores [experimental mg mapgen](https://forum.minetest.net/viewtopic.php?t=7263).
 It does not depend on any particular mapgen.
-You can create your own [[village types|VillageTypes]] based on your own [[Buildings|Buildings]}.
+You can create your own [[village types|VillageTypes]] based on your own [[Buildings|Buildings]].
 
 ##Quick start
 
@@ -27,6 +27,8 @@ I'm soon going to add a modpack which will contain all the mods you might be int
 * [[6. Village types|VillageTypes]]
 * [[7. Buildings|Buildings]]
 * [[8. Replacements|Replacements]]
+
+##License
 
 ##Thanks
 
