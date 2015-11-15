@@ -1,5 +1,6 @@
 #Villages for MineTest
 
+![A medieval village](images/village.jpg)
 This mod adds villages to [Minetest](http://www.minetest.net).
 The mod is based on (and derived from)
 Nores [experimental mg mapgen](https://forum.minetest.net/viewtopic.php?t=7263).
