@@ -1,4 +1,4 @@
-## Chat commands
+##4. Chat commands
 
 If you want to know where the next village is, use the `/vmap` command. It will show you a map with the positions of sourrounding villages. Each village type is represented by a diffrent texture.
 ![vmap](images/mg_villages_vmap.jpg)

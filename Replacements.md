@@ -1,4 +1,4 @@
-##Replacements
+##8. Replacements
 
 One central aspect of this mod is that each village selects some random materials and uses those instead of the materials the houses where originally built with.
 What is replaced by what depends on the [[village type|VillageTypes]].

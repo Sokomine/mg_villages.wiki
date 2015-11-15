@@ -1,4 +1,4 @@
-##Features
+##1. Features
 
 Diffrent [[village types|VillageTypes]] are spawned:
 * For each village, a random [[village type|VillageTypes]] (determines which buildings are used), [[replacements of materials|Replacements]], size, unique name and id are choosen.

@@ -1,4 +1,4 @@
-##Buildings
+##7. Buildings
 
 All villages are constructed by arranging pre-built houses (schematics) alongside roads.
 
@@ -10,7 +10,7 @@ minetest schematic format (.mts), or even a schematic (.schematic) exported from
 
 Calling `mg_villages.add_building( building_data )` adds the building which is described in the table `building_data`.
 
-###Internal structure of building_data
+###7.1 Internal structure of building_data
 
 Location of the schematic:
 * `mts_path` (required) the path to the folder holding the schematic
@@ -56,7 +56,7 @@ Values used internally:
 * `after_place_node`(interal) list of nodenames for which after_place_node has to be called
 * `scm_data_cache` (internal) representation of the schematic in a 3d lua table
 
-###Example
+###7.2 Example
 
 Example of adding a simple house:
 `mg_villages.add_building( { scm="sandcity_tiny_3_1_270", mts_path=path, weight={sandcity=1, single=1}, inh=nil,  typ='house'})`

@@ -1,4 +1,4 @@
-## The protection system
+##3. The protection system
 
 As many hopeful villages where griefed by wandering players, the villagers (mostly absent...) decided to add some protection to their villages. Independent of the protection system used elsewhere on the server, villages and lone houses spawned by this mod are protected against griefing.
 

@@ -1,11 +1,11 @@
-##Village types
+##6. Village types
 
 Real villages may vary a lot depending on which region and century they where built in.
 The style houses are built in also varies from player to player.
 Thus, groups of houses (blueprints, schematics) are grouped into village types.
 Each house may belong to more than one village type, but all the houses belonging to one village type ought to visually fit together.
 
-###What a village type consists of
+###6.1 What a village type consists of
 
 * Buildings which share a common style as to please the eye
 * [[Replacements|Replacements]] are applied to all houses in a village the same way (except for the fruit grown).
@@ -18,7 +18,7 @@ cotton; others usually just let the grass grow.
 * Requirements as to which mods need to be there so that the village can be placed.
 
 
-###Village types without further dependencies
+###6.2 Village types without further dependencies
 
 These are directly included in **mg_villages** and always available.
 
@@ -28,7 +28,7 @@ And also these houses here.
 
 **taoki** from MirceaKitsune's [Structure IO mod](url=https://forum.minetest.net/viewtopic.php?t=5524)
 
-###Village types depending on the cottages mod
+###6.3 Village types depending on the cottages mod
 
 The houses for these village types below have been built by me, Sokomine. They require my
 [cottages mod](https://forum.minetest.net/viewtopic.php?t=5120)
@@ -52,7 +52,7 @@ These village types are also directly included in **mg_villages** but will only 
 [DreamBuilder Game](https://forum.minetest.net/viewtopic.php?t=9196).
 The grasshuts where heavily inspired by [Mossmanikin](https://forum.minetest.net/viewtopic.php?id=6338).
 
-###Village type canadian
+###6.4 Village type canadian
 
 **canadian** by Mauvebic/LadyMacBest is taken from
 [some version of Mauvebics MM2 modpac](https://forum.minetest.net/viewtopic.php?t=1598).
@@ -61,7 +61,7 @@ The houses in here are more suitable for a town instead of a village.
 They're big and well-built.
 It's a pity that the mod can no longer be found.
 
-###Special types for lone houses
+###6.5 Special types for lone houses
 
 Lone houses outside villages may also spawn. The purpose of some of them may be obvious from their name:
 **tower**,
@@ -75,7 +75,7 @@ Lone houses outside villages may also spawn. The purpose of some of them may be 
 **farm_full** (for full-time farmers who have their own horses and can live off their land).
 The type **single** is a catch-all for types not covered above.
 
-###Additional village types found in extra mods
+###6.6 Additional village types found in extra mods
 
 These mods exist mostly in order to show you how easy it is to create a new village type.
 They also create nice villages using mostly default nodes.
@@ -101,7 +101,7 @@ That city is intended to be a home for those poor sandmobs that we all so often 
 Note also that it has `space_between_buildings=-1`, letting the houses be together wall-by-wall, with no gap inbetween.
 
 
-###Adding your own village type
+###6.7 Adding your own village type
 
 It's easy to add your own new village type. Just call
 `mg_villages.add_village_type( name_of_village_type, table )`

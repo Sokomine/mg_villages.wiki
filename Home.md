@@ -1,17 +1,10 @@
 Welcome to the mg_villages wiki!
 
-[[Features|Features]]
-
-[[The protection system|Protection]]
-
-[[Chat commands|ChatCommands]]
-
-[[Privs used|Privs]]
-
-[[Supported mods|SupportedMods]]
-
-[[Village types|VillageTypes]]
-
-[[Buildings|Buildings]]
-
-[[Replacements|Replacements]]
+[[1. Features|Features]]
+[[2. Supported mods|SupportedMods]]
+[[3. The protection system|Protection]]
+[[4. Chat commands|ChatCommands]]
+[[5. Privs used|Privs]]
+[[6. Village types|VillageTypes]]
+[[7. Buildings|Buildings]]
+[[8. Replacements|Replacements]]

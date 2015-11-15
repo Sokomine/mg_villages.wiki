@@ -1,9 +1,9 @@
-##Supported mods/interaction with other mods
+##2. Supported mods/interaction with other mods
 
 One of the goals in development of this mod was to allow for a lot of flexibility, while also allowing for detailled, intresting villages.
 In order to achieve that, **mg_villages** interacts with several other mods.
 
-###Required mods
+###2.1 Required mods
 
 The actual placement of the houses is done by the
 [handle_schematics mod](https://forum.minetest.net/viewtopic.php?f=9&t=13116&p=189744).
@@ -25,7 +25,7 @@ It's a bit difficult to place houses if the nodes they are made of do not exist.
 
 In general, if you have Minetest Game, RealTest or another subgame, you ought to be fine.
 
-###Go farming
+###2.2 Go farming
 
 In combination with
 [farming_plus](https://forum.minetest.net/viewtopic.php?f=11&t=2787),
@@ -35,7 +35,7 @@ cotton plants grown on fields belonging to a building get replaced by a random f
 This fruit may of course also be cotton.
 Farms get more intresting if they grow diffrent types of plants, so please install one of these farming mods for more fun!
 
-###Cottages, snow, traders and bells
+###2.3 Cottages, snow, traders and bells
 
 What do they have in common?
 Well, most of them where written specificly for the villages.
@@ -89,7 +89,7 @@ There are also several mods which add new [[village types|VillageTypes]] to the 
 They act mostly as a demonstration as to how this can be done.
 Of course they can also increase the variety of villages found in your world.
 
-###Trees are important
+###2.4 Trees are important
 
 With [ethereal](https://forum.minetest.net/viewtopic.php?t=7656),
 you'll get new tree types and villages built out of them.
@@ -131,7 +131,7 @@ Nores mapgen is where the basic code for the village generation comes from.
 However, using [experimental mapgen mod](https://forum.minetest.net/viewtopic.php?t=7263)
 and **mg_villages** in combination may result in errors due to both trying to place villages at the same location.
 
-###More variants of stony nodes
+###2.5 More variants of stony nodes
 
 With [Moreblocks](https://forum.minetest.net/viewtopic.php?t=509),
 many decorative blocks for buildings are added to the game.
