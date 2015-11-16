@@ -63,6 +63,7 @@ The grasshuts where heavily inspired by [Mossmanikin](https://forum.minetest.net
 
 ###6.4 Village type canadian
 
+![Canadian](images/vt_canadian.jpg)   
 **canadian** by Mauvebic/LadyMacBest is taken from
 [some version of Mauvebics MM2 modpac](https://forum.minetest.net/viewtopic.php?t=1598).
 The modpack is no longer available.

@@ -94,6 +94,7 @@ Of course they can also increase the variety of villages found in your world.
 
 ###2.4 Trees are important
 
+![Medieval village using ethereal](images/mg_villages_ethereal.jpg)   
 With [ethereal](https://forum.minetest.net/viewtopic.php?t=7656),
 you'll get new tree types and villages built out of them.
 Ethereal comes with a wide variety of trees and has a very nice biome system.
