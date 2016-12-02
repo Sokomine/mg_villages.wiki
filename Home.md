@@ -9,7 +9,9 @@ You can create your own [[village types|VillageTypes]] based on your own [[Build
 
 ##Quick start
 
-I'm soon going to add a modpack which will contain all the mods you might be intrested in in order to get the fullest out of mg_villages.
+A modpack containing all the diffrent village types and mods required for a quick start
+can be found in the [villages modpack](https://forum.minetest.net/viewtopic.php?f=9&t=13589)
+introduced on the Minetest forum.
 
 ##Requirements
 
